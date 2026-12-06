@@ -1,7 +1,7 @@
 import os
 
-# One sentence, a studio statement quietly falling apart.
-ENTRY = "Our biggest game has been delayed again, entirely because of the horse, and we ask that you respect its privacy at this difficult time."
+# One sentence: the most believable delay of all, said out loud.
+ENTRY = "The game is finished, but it doesn't match the trailer, and it turned out cheaper to delay the game than to admit the trailer lied."
 
 
 def main():
