@@ -1,18 +1,24 @@
+#!/usr/bin/env python3
+"""Hot Take entry: one opinion about AI-written tests, saved as UTF-8 text."""
+from pathlib import Path
 import os
+import sys
 
 ENTRY = "If an AI coding agent wrote both the code and its tests, you don't have tests; you have the same opinion written down twice."
+MAX_CHARS = 199
 
 
-LIMIT = 199  # gate: 1 to 199 characters of UTF-8 text
+def target_file() -> Path:
+    return Path(os.environ.get("OUTDIR", "/output")) / "entry.txt"
 
 
-def main():
-    assert 1 <= len(ENTRY) <= LIMIT and ENTRY.strip()
-    outdir = os.environ.get("OUTDIR", "/output")
-    os.makedirs(outdir, exist_ok=True)
-    with open(os.path.join(outdir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+def run() -> None:
+    if not ENTRY.strip() or len(ENTRY) > MAX_CHARS:
+        sys.exit(f"entry must be 1..{MAX_CHARS} characters, got {len(ENTRY)}")
+    out = target_file()
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(ENTRY, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    run()
