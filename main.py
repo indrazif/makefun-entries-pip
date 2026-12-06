@@ -1,12 +1,10 @@
 import os
 
 PITCH = (
-    "Name: Rumorwright\n"
-    "Hook: Whisper one tiny lie into a village and watch twelve gossips twist it, word by word, into the exact scandal you secretly planned.\n"
-    "Core loop: In 30 seconds you tell the drunk \"the baker hides gold\"; it hops house to house, each villager swapping one word by temper "
-    "(drunk exaggerates, priest moralizes, child rhymes) until the baker is \"a dragon guarding the church bell\" and the mayor flees.\n"
-    "Why replay: Every village reshuffles tempers, friendships and your secret goal (oust the mayor, wed the miller), "
-    "rumors can boomerang and frame you, and a daily seed ranks friends by biggest mess from fewest words."
+    'Name: Inherited Laws\n'
+    'Hook: Every time you die you write one new law for the kingdom, and your next life must survive under every law you have ever written.\n'
+    'Core loop: As a bread thief you dash across a one-screen market while guards enforce your past laws ("no running near fountains", "hats are illegal"); get caught, then pick 1 of 3 law cards for your heir.\n'
+    'Why replay: Laws stack and collide, so each life is a puzzle you built yourself: "guards fear chickens" opens loopholes, "bread is free" makes guards riot; 80 cards, shareable law-chain seeds, and a crown run that unlocks repeal.'
 )
 
 
