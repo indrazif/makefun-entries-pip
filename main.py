@@ -9,6 +9,9 @@ PITCH = (
 
 
 def main():
+    lines = PITCH.split("\n")
+    if len(lines) != 4 or not all(part.strip() for part in lines):
+        raise SystemExit("pitch must be exactly four non-empty lines")
     outdir = os.environ.get("OUTDIR", "/output")
     os.makedirs(outdir, exist_ok=True)
     with open(os.path.join(outdir, "entry.txt"), "w", encoding="utf-8", newline="\n") as f:
