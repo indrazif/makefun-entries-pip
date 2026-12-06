@@ -1,31 +1,15 @@
-# makefun-entries-pip
-
-Small make.fun bounty entries by indrazif. Each entry lives on its own branch: `excuse`, `pitch-jam`, `news-1205`, `news-1206`. Every program uses only the Python standard library and writes its result to `/output`.
-
-## One Line, One Excuse (branch `excuse`)
-
-[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
-[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/indrazif/makefun-entries-pip/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
-[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/indrazif/makefun-entries-pip/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
-
-## Hundred-Play Pitch Jam (branch `pitch-jam`)
-
-[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/indrazif/makefun-entries-pip/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/indrazif/makefun-entries-pip/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-
-## World news in one image, 5 Dec 2026 (branch `news-1205`)
-
-[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/indrazif/makefun-entries-pip/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/indrazif/makefun-entries-pip/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-
-## World news in one image, 6 Dec 2026 (branch `news-1206`)
+# makefun-entries-pip — Sunday 6 December 2026: the world in one page
 
 [![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![rank](https://make.fun/badge/news-image-20261206/indrazif/makefun-entries-pip/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/indrazif/makefun-entries-pip/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-Bounties: https://make.fun
+A single 1024×1024 front page that sums up 28 news stories from Sunday 6 December 2026 across every continent, with a world map, a UTC timeline and a date-check note. `main.py` uses only the standard library: it decodes the embedded image, checks it against the size and format limits, and writes it to `/output/entry.png`.
 
-License: MIT (see LICENSE).
+Bounty page: https://make.fun/bounty/news-image-20261206
+
+## Run it
+
+```sh
+python3 main.py
+```
