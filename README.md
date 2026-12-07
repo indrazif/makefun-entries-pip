@@ -8,6 +8,11 @@ A four-line pitch for Inherited Laws, an original roguelite where every death wr
 
 Bounty page: https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd
 
+## Why it works
+
+The hook is a loop, not a scene: every death writes a law, and every law reshapes the next run. The 12-law cap forces hard choices — repeal a law you engineered, or keep it and survive it.
+A daily seed puts every player in the same kingdom, so the best run is a real race.
+
 ## Run it
 
 ```sh

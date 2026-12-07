@@ -8,6 +8,11 @@ PITCH = (
 )
 MAX_CHARS = 800
 MAX_WORDS = 120
+# The pitch's engine: one stolen loaf becomes law, and law becomes the level.
+# Every heir inherits the kingdom the last thief left behind.
+LAW_CAP = 12
+CARDS = 80
+DAILY_SEED_NOTE = "everyone inherits the same kingdom each day"
 
 
 def main():
